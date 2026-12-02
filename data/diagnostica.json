@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "keys": {
   "B0": {
-   "n": 6148,
+   "n": 6064,
    "min": 1.569,
-   "p5": 1.879,
-   "med": 2.099,
-   "p95": 2.229,
+   "p5": 1.875,
+   "med": 2.089,
+   "p95": 2.227,
    "max": 2.999,
    "sotto_1.7": 1,
    "sopra_2.4": 37,
@@ -28,14 +28,6 @@
      false
     ],
     [
-     1.744,
-     "14328",
-     "MYLTON S.R.L.",
-     "Napoli",
-     "NA",
-     false
-    ],
-    [
      1.749,
      "33454",
      "ZENO CIRO",
@@ -45,17 +37,25 @@
     ],
     [
      1.755,
-     "20970",
-     "b.oil srl",
+     "57528",
+     "via argine 425",
      "Napoli",
      "NA",
      false
     ],
     [
-     1.755,
-     "57528",
-     "via argine 425",
-     "Napoli",
+     1.769,
+     "43824",
+     "FFuel",
+     "Ercolano",
+     "NA",
+     false
+    ],
+    [
+     1.77,
+     "51685",
+     "Easy Mariglianella",
+     "Mariglianella",
      "NA",
      false
     ]
@@ -96,14 +96,14 @@
    ]
   },
   "B1": {
-   "n": 8551,
+   "n": 8462,
    "min": 1.569,
    "p5": 1.859,
-   "med": 1.905,
-   "p95": 1.99,
+   "med": 1.899,
+   "p95": 1.989,
    "max": 2.789,
-   "sotto_1.7": 6,
-   "sopra_2.4": 16,
+   "sotto_1.7": 5,
+   "sopra_2.4": 15,
    "piu_bassi": [
     [
      1.569,
@@ -119,14 +119,6 @@
      "ALA TERRICCIOLA",
      "Terricciola",
      "PI",
-     false
-    ],
-    [
-     1.659,
-     "17918",
-     "di vincenzo gennaro",
-     "Calvizzano",
-     "NA",
      false
     ],
     [
@@ -151,6 +143,14 @@
      "56140 ENI",
      "Napoli",
      "NA",
+     false
+    ],
+    [
+     1.709,
+     "59989",
+     "Easy Service, Via Aurelia",
+     "Roma",
+     "RM",
      false
     ]
    ],
@@ -190,14 +190,14 @@
    ]
   },
   "D0": {
-   "n": 6124,
+   "n": 6043,
    "min": 1.659,
-   "p5": 2.149,
+   "p5": 2.148,
    "med": 2.359,
-   "p95": 2.499,
+   "p95": 2.497,
    "max": 3.189,
    "sotto_1.7": 2,
-   "sopra_2.4": 1720,
+   "sopra_2.4": 1523,
    "piu_bassi": [
     [
      1.659,
@@ -284,14 +284,14 @@
    ]
   },
   "D1": {
-   "n": 8536,
+   "n": 8449,
    "min": 1.198,
-   "p5": 2.139,
-   "med": 2.18,
-   "p95": 2.237,
+   "p5": 2.13,
+   "med": 2.179,
+   "p95": 2.229,
    "max": 2.799,
-   "sotto_1.7": 11,
-   "sopra_2.4": 40,
+   "sotto_1.7": 10,
+   "sopra_2.4": 38,
    "piu_bassi": [
     [
      1.198,
@@ -326,19 +326,19 @@
      false
     ],
     [
-     1.639,
-     "17918",
-     "di vincenzo gennaro",
-     "Calvizzano",
-     "NA",
-     false
-    ],
-    [
      1.647,
      "26981",
      "Fra.Ro.Ma (Nautico)",
      "Venezia",
      "VE",
+     false
+    ],
+    [
+     1.649,
+     "50492",
+     "STAZIONE DI SERVIZIO ENI di Valsecchi Andrea",
+     "Bergamo",
+     "BG",
      false
     ]
    ],
@@ -378,13 +378,13 @@
    ]
   },
   "G0": {
-   "n": 1828,
+   "n": 1807,
    "min": 0.549,
    "p5": 0.779,
-   "med": 0.849,
+   "med": 0.848,
    "p95": 0.949,
    "max": 1.219,
-   "sotto_1.7": 1828,
+   "sotto_1.7": 1807,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -392,6 +392,14 @@
      "32490",
      "CASTEL VOLTURNO SS 7/IV DOMITIANA KM 30+800",
      "Castel Volturno",
+     "CE",
+     false
+    ],
+    [
+     0.669,
+     "55084",
+     "GREEN GAS  STAZIONE DI SERVIZIO ",
+     "San Cipriano D'Aversa",
      "CE",
      false
     ],
@@ -425,14 +433,6 @@
      "AG012",
      "Ribera",
      "AG",
-     false
-    ],
-    [
-     0.699,
-     "58665",
-     "IP - FAGGIANO SP105 KM 1.100",
-     "Faggiano",
-     "TA",
      false
     ]
    ],
@@ -472,13 +472,13 @@
    ]
   },
   "G1": {
-   "n": 76,
+   "n": 75,
    "min": 0.699,
    "p5": 0.734,
    "med": 0.839,
    "p95": 0.958,
    "max": 0.999,
-   "sotto_1.7": 76,
+   "sotto_1.7": 75,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -566,14 +566,14 @@
    ]
   },
   "M0": {
-   "n": 575,
+   "n": 569,
    "min": 0.936,
-   "p5": 1.797,
-   "med": 2.189,
+   "p5": 1.799,
+   "med": 2.197,
    "p95": 2.499,
    "max": 4.999,
-   "sotto_1.7": 25,
-   "sopra_2.4": 43,
+   "sotto_1.7": 23,
+   "sopra_2.4": 44,
    "piu_bassi": [
     [
      0.936,
@@ -626,19 +626,19 @@
    ],
    "piu_alti": [
     [
-     2.799,
-     "4008",
-     "METANO ROMEA s.r.l.s.",
-     "Comacchio",
-     "FE",
-     false
-    ],
-    [
      2.809,
      "60977",
      "TPXX6",
      "Mazara Del Vallo",
      "TP",
+     false
+    ],
+    [
+     2.999,
+     "42534",
+     "DR CARBURANTI",
+     "Castello Di Cisterna",
+     "NA",
      false
     ],
     [
@@ -660,7 +660,7 @@
    ]
   },
   "M1": {
-   "n": 38,
+   "n": 36,
    "min": 1.699,
    "p5": 1.799,
    "med": 2.149,
@@ -686,14 +686,6 @@
      false
     ],
     [
-     1.849,
-     "61842",
-     "metano ostellato",
-     "Ostellato",
-     "FE",
-     false
-    ],
-    [
      1.879,
      "56188",
      "IPERAL CARBURANTI GERA LARIO",
@@ -715,6 +707,14 @@
      "eMMeGi",
      "Sala Consilina",
      "SA",
+     false
+    ],
+    [
+     1.899,
+     "62910",
+     "IP FM PETROL VALDERA",
+     "Pontedera",
+     "PI",
      false
     ]
    ],
