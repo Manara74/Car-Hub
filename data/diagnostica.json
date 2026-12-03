@@ -2,73 +2,65 @@
  "date": "2026-12-02",
  "keys": {
   "B0": {
-   "n": 6064,
-   "min": 1.569,
-   "p5": 1.875,
+   "n": 13548,
+   "min": 1.132,
+   "p5": 1.877,
    "med": 2.089,
-   "p95": 2.227,
-   "max": 2.999,
-   "sotto_1.7": 1,
-   "sopra_2.4": 37,
+   "p95": 2.219,
+   "max": 3.25,
+   "sotto_1.7": 14,
+   "sopra_2.4": 69,
    "piu_bassi": [
     [
-     1.569,
-     "36845",
-     "Via Degli Angeli",
-     "Roma",
-     "RM",
+     1.132,
+     "9205",
+     "ENI TREPALLE",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.739,
-     "54145",
-     "STAR OIL",
-     "Avezzano",
-     "AQ",
+     1.149,
+     "22628",
+     "GES.CAR. SAS",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.749,
-     "33454",
-     "ZENO CIRO",
-     "Torre Del Greco",
-     "NA",
+     1.533,
+     "21866",
+     "TOTAL ERG - LIVIGNO",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.755,
-     "57528",
-     "via argine 425",
-     "Napoli",
-     "NA",
+     1.533,
+     "21869",
+     "TOTAL ERG - LIVIGNO",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.769,
-     "43824",
-     "FFuel",
-     "Ercolano",
-     "NA",
+     1.534,
+     "23219",
+     "PETROL",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.77,
-     "51685",
-     "Easy Mariglianella",
-     "Mariglianella",
-     "NA",
+     1.539,
+     "22670",
+     "CU.BA. SRL",
+     "Livigno",
+     "SO",
      false
     ]
    ],
    "piu_alti": [
-    [
-     2.763,
-     "61340",
-     "Gestore MBL srl",
-     "Capraia Isola",
-     "LI",
-     false
-    ],
     [
      2.789,
      "15315",
@@ -86,90 +78,98 @@
      false
     ],
     [
-     2.999,
-     "59919",
-     "SANTORO PETROLI -  TORELLA DEI LOMBARDI",
-     "Torella Dei Lombardi",
-     "AV",
+     2.899,
+     "60725",
+     "SERVICE CAR SAS S.C. OIL",
+     "Caserta",
+     "CE",
+     false
+    ],
+    [
+     3.25,
+     "60141",
+     "NAUTILUS AVIATION SPA LINOSA",
+     "Lampedusa E Linosa",
+     "AG",
      false
     ]
    ]
   },
   "B1": {
-   "n": 8462,
-   "min": 1.569,
-   "p5": 1.859,
+   "n": 19985,
+   "min": 1.132,
+   "p5": 1.857,
    "med": 1.899,
-   "p95": 1.989,
+   "p95": 1.979,
    "max": 2.789,
-   "sotto_1.7": 5,
-   "sopra_2.4": 15,
+   "sotto_1.7": 18,
+   "sopra_2.4": 19,
    "piu_bassi": [
     [
-     1.569,
-     "36845",
-     "Via Degli Angeli",
-     "Roma",
-     "RM",
+     1.132,
+     "9205",
+     "ENI TREPALLE",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.599,
-     "62020",
-     "ALA TERRICCIOLA",
-     "Terricciola",
-     "PI",
+     1.149,
+     "22628",
+     "GES.CAR. SAS",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.668,
-     "50492",
-     "STAZIONE DI SERVIZIO ENI di Valsecchi Andrea",
-     "Bergamo",
-     "BG",
+     1.533,
+     "21866",
+     "TOTAL ERG - LIVIGNO",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.699,
-     "52096",
-     "IP San Romano",
-     "Montopoli In Val D'Arno",
-     "PI",
+     1.533,
+     "21869",
+     "TOTAL ERG - LIVIGNO",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.699,
-     "53725",
-     "56140 ENI",
-     "Napoli",
-     "NA",
+     1.533,
+     "51363",
+     "Global Srl",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.709,
-     "59989",
-     "Easy Service, Via Aurelia",
-     "Roma",
-     "RM",
+     1.534,
+     "23219",
+     "PETROL",
+     "Livigno",
+     "SO",
      false
     ]
    ],
    "piu_alti": [
     [
-     2.659,
-     "61198",
-     "TP114",
-     "Pantelleria",
-     "TP",
-     false
+     2.699,
+     "61729",
+     "POSTUMIA NORD",
+     "Bolzano Vicentino",
+     "VI",
+     true
     ],
     [
-     2.659,
-     "61542",
-     "GR Green Carburanti",
-     "Pantelleria",
-     "TP",
-     false
+     2.699,
+     "61730",
+     "POSTUMIA SUD",
+     "Bolzano Vicentino",
+     "VI",
+     true
     ],
     [
      2.763,
@@ -190,79 +190,79 @@
    ]
   },
   "D0": {
-   "n": 6043,
-   "min": 1.659,
-   "p5": 2.148,
+   "n": 13502,
+   "min": 1.3,
+   "p5": 2.149,
    "med": 2.359,
-   "p95": 2.497,
+   "p95": 2.489,
    "max": 3.189,
-   "sotto_1.7": 2,
-   "sopra_2.4": 1523,
+   "sotto_1.7": 16,
+   "sopra_2.4": 3269,
    "piu_bassi": [
     [
-     1.659,
-     "33454",
-     "ZENO CIRO",
-     "Torre Del Greco",
-     "NA",
+     1.3,
+     "22628",
+     "GES.CAR. SAS",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.689,
-     "37062",
-     "AdS Agip - Candela Casello A16",
-     "Candela",
-     "FG",
+     1.599,
+     "54868",
+     "STAR OIL",
+     "Roma",
+     "RM",
      false
     ],
     [
-     1.799,
-     "9144",
-     "SP ENERGIA SICILIANA",
-     "Avola",
-     "SR",
+     1.613,
+     "51363",
+     "Global Srl",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.82,
-     "44315",
-     "stazione ip",
-     "Corleto Perticara",
-     "PZ",
+     1.639,
+     "58876",
+     "MONTEPORZIO",
+     "Monte Porzio Catone",
+     "RM",
      false
     ],
     [
-     1.869,
-     "50492",
-     "STAZIONE DI SERVIZIO ENI di Valsecchi Andrea",
-     "Bergamo",
-     "BG",
+     1.647,
+     "23219",
+     "PETROL",
+     "Livigno",
+     "SO",
      false
     ],
     [
-     1.874,
-     "52096",
-     "IP San Romano",
-     "Montopoli In Val D'Arno",
-     "PI",
+     1.648,
+     "21866",
+     "TOTAL ERG - LIVIGNO",
+     "Livigno",
+     "SO",
      false
     ]
    ],
    "piu_alti": [
     [
-     2.899,
-     "62304",
-     "DAL ZOTTO S.A.S.",
-     "Pantelleria",
-     "TP",
+     3.175,
+     "21783",
+     "IP MONDOVI' VIA CUNEO 107",
+     "Mondovì",
+     "CN",
      false
     ],
     [
-     2.999,
-     "59919",
-     "SANTORO PETROLI -  TORELLA DEI LOMBARDI",
-     "Torella Dei Lombardi",
-     "AV",
+     3.175,
+     "22620",
+     "IP VERZUOLO",
+     "Verzuolo",
+     "CN",
      false
     ],
     [
@@ -284,14 +284,14 @@
    ]
   },
   "D1": {
-   "n": 8449,
+   "n": 19955,
    "min": 1.198,
-   "p5": 2.13,
+   "p5": 2.135,
    "med": 2.179,
    "p95": 2.229,
-   "max": 2.799,
-   "sotto_1.7": 10,
-   "sopra_2.4": 38,
+   "max": 2.939,
+   "sotto_1.7": 25,
+   "sopra_2.4": 73,
    "piu_bassi": [
     [
      1.198,
@@ -299,6 +299,22 @@
      "EUROPAM - CASTELFRANCO VENETO",
      "Castelfranco Veneto",
      "TV",
+     false
+    ],
+    [
+     1.3,
+     "22628",
+     "GES.CAR. SAS",
+     "Livigno",
+     "SO",
+     false
+    ],
+    [
+     1.598,
+     "51363",
+     "Global Srl",
+     "Livigno",
+     "SO",
      false
     ],
     [
@@ -324,49 +340,9 @@
      "Fano",
      "PU",
      false
-    ],
-    [
-     1.647,
-     "26981",
-     "Fra.Ro.Ma (Nautico)",
-     "Venezia",
-     "VE",
-     false
-    ],
-    [
-     1.649,
-     "50492",
-     "STAZIONE DI SERVIZIO ENI di Valsecchi Andrea",
-     "Bergamo",
-     "BG",
-     false
     ]
    ],
    "piu_alti": [
-    [
-     2.719,
-     "40673",
-     "Costanzo Carburanti s.r.l.",
-     "Lampedusa E Linosa",
-     "AG",
-     false
-    ],
-    [
-     2.799,
-     "15315",
-     "RUBECA MARIO",
-     "Marsciano",
-     "PG",
-     false
-    ],
-    [
-     2.799,
-     "61198",
-     "TP114",
-     "Pantelleria",
-     "TP",
-     false
-    ],
     [
      2.799,
      "61542",
@@ -374,33 +350,73 @@
      "Pantelleria",
      "TP",
      false
+    ],
+    [
+     2.899,
+     "61729",
+     "POSTUMIA NORD",
+     "Bolzano Vicentino",
+     "VI",
+     true
+    ],
+    [
+     2.899,
+     "61730",
+     "POSTUMIA SUD",
+     "Bolzano Vicentino",
+     "VI",
+     true
+    ],
+    [
+     2.939,
+     "44941",
+     "Service Station",
+     "Fenegrò",
+     "CO",
+     false
     ]
    ]
   },
   "G0": {
-   "n": 1807,
-   "min": 0.549,
+   "n": 4464,
+   "min": 0.629,
    "p5": 0.779,
-   "med": 0.848,
+   "med": 0.849,
    "p95": 0.949,
-   "max": 1.219,
-   "sotto_1.7": 1807,
+   "max": 1.399,
+   "sotto_1.7": 4464,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
-     0.549,
-     "32490",
-     "CASTEL VOLTURNO SS 7/IV DOMITIANA KM 30+800",
-     "Castel Volturno",
-     "CE",
+     0.629,
+     "49456",
+     "Interpetrol_Termoli",
+     "Termoli",
+     "CB",
+     false
+    ],
+    [
+     0.659,
+     "34779",
+     "GRAZI PETROLI",
+     "Modena",
+     "MO",
      false
     ],
     [
      0.669,
      "55084",
-     "GREEN GAS  STAZIONE DI SERVIZIO ",
+     "GREEN GAS  STAZIONE DI SERVIZIO",
      "San Cipriano D'Aversa",
      "CE",
+     false
+    ],
+    [
+     0.669,
+     "59551",
+     "SHELL BERGAMO",
+     "Bergamo",
+     "BG",
      false
     ],
     [
@@ -418,33 +434,9 @@
      "Melfi",
      "PZ",
      false
-    ],
-    [
-     0.699,
-     "51220",
-     "USAGAS SRL",
-     "San Giuseppe Vesuviano",
-     "NA",
-     false
-    ],
-    [
-     0.699,
-     "53841",
-     "AG012",
-     "Ribera",
-     "AG",
-     false
     ]
    ],
    "piu_alti": [
-    [
-     1.059,
-     "48025",
-     "Gas Point",
-     "Mineo",
-     "CT",
-     false
-    ],
     [
      1.111,
      "51787",
@@ -468,41 +460,41 @@
      "Borgetto",
      "PA",
      false
+    ],
+    [
+     1.399,
+     "4210",
+     "BORIS SERVICE",
+     "Bono",
+     "SS",
+     false
     ]
    ]
   },
   "G1": {
-   "n": 75,
-   "min": 0.699,
-   "p5": 0.734,
+   "n": 153,
+   "min": 0.677,
+   "p5": 0.759,
    "med": 0.839,
-   "p95": 0.958,
+   "p95": 0.954,
    "max": 0.999,
-   "sotto_1.7": 75,
+   "sotto_1.7": 153,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
-     0.699,
-     "61178",
-     "ENI STATION",
-     "Mortegliano",
-     "UD",
+     0.677,
+     "58119",
+     "fp",
+     "San Cipirello",
+     "PA",
      false
     ],
     [
-     0.702,
-     "53336",
-     "FC carburanti di Francesco Cardamone",
-     "Spezzano Della Sila",
-     "CS",
-     false
-    ],
-    [
-     0.725,
-     "62832",
-     "ESSO 14",
-     "Catanzaro",
-     "CZ",
+     0.729,
+     "61785",
+     "Economy srl - Caltignaga",
+     "Caltignaga",
+     "NO",
      false
     ],
     [
@@ -528,29 +520,37 @@
      "Marene",
      "CN",
      false
+    ],
+    [
+     0.759,
+     "42264",
+     "ENI via emilia levante faenza",
+     "Faenza",
+     "RA",
+     false
     ]
    ],
    "piu_alti": [
     [
-     0.958,
-     "60854",
-     "PETROL COMPANY GRAVINA DI CATANIA",
-     "Gravina Di Catania",
-     "CT",
-     false
+     0.959,
+     "51024",
+     "CONERO EST",
+     "Numana",
+     "AN",
+     true
     ],
     [
-     0.959,
-     "49508",
-     "MAURIZIO SEBASTIANO MARCHETTA",
-     "Barcellona Pozzo Di Gotto",
-     "ME",
-     false
+     0.969,
+     "3918",
+     "CANTAGALLO OVEST",
+     "Casalecchio Di Reno",
+     "BO",
+     true
     ],
     [
      0.969,
      "58439",
-     "COGEKAT",
+     "COGEKAT MOTTA SANT'ANASTASIA",
      "Motta Sant'Anastasia",
      "CT",
      false
@@ -566,14 +566,14 @@
    ]
   },
   "M0": {
-   "n": 569,
+   "n": 1441,
    "min": 0.936,
-   "p5": 1.799,
-   "med": 2.197,
+   "p5": 1.849,
+   "med": 2.195,
    "p95": 2.499,
    "max": 4.999,
-   "sotto_1.7": 23,
-   "sopra_2.4": 44,
+   "sotto_1.7": 45,
+   "sopra_2.4": 112,
    "piu_bassi": [
     [
      0.936,
@@ -608,43 +608,43 @@
      false
     ],
     [
-     1.359,
-     "59073",
-     "Ip Argenta",
-     "Argenta",
-     "FE",
+     1.395,
+     "29850",
+     "Sia Fuel San Martino di Venezze",
+     "San Martino Di Venezze",
+     "RO",
      false
     ],
     [
-     1.49,
-     "63365",
-     "G.D.M. S.N.C. DI MARGHERITA GIUSEPPE, DONATO E MARIO",
-     "Viggiano",
-     "PZ",
+     1.399,
+     "59551",
+     "SHELL BERGAMO",
+     "Bergamo",
+     "BG",
      false
     ]
    ],
    "piu_alti": [
     [
-     2.809,
-     "60977",
-     "TPXX6",
-     "Mazara Del Vallo",
-     "TP",
+     3.199,
+     "51933",
+     "OIL ITALIA LONGARONE",
+     "Longarone",
+     "BL",
      false
     ],
     [
-     2.999,
-     "42534",
-     "DR CARBURANTI",
-     "Castello Di Cisterna",
-     "NA",
+     3.199,
+     "55363",
+     "Azzalini Energie Belluno Metano",
+     "Belluno",
+     "BL",
      false
     ],
     [
      3.39,
      "63969",
-     "lemi di gef srls - snc",
+     "myOil",
      "Roma",
      "RM",
      false
@@ -660,15 +660,47 @@
    ]
   },
   "M1": {
-   "n": 36,
-   "min": 1.699,
+   "n": 100,
+   "min": 1.315,
    "p5": 1.799,
-   "med": 2.149,
-   "p95": 2.599,
-   "max": 2.599,
-   "sotto_1.7": 1,
-   "sopra_2.4": 4,
+   "med": 2.099,
+   "p95": 2.5,
+   "max": 3.199,
+   "sotto_1.7": 5,
+   "sopra_2.4": 8,
    "piu_bassi": [
+    [
+     1.315,
+     "54303",
+     "IL GIGANTE SELF H24 -VILLASANTA-",
+     "Villasanta",
+     "MB",
+     false
+    ],
+    [
+     1.49,
+     "52329",
+     "Bosco Gerolo Valtrebbia Biometano",
+     "Rivergaro",
+     "PC",
+     false
+    ],
+    [
+     1.499,
+     "35428",
+     "ENI SAN DONATO METANO",
+     "San Donato Milanese",
+     "MI",
+     false
+    ],
+    [
+     1.699,
+     "4028",
+     "METANO AUTO DESIO SRL",
+     "Desio",
+     "MB",
+     false
+    ],
     [
      1.699,
      "41522",
@@ -684,63 +716,15 @@
      "Andria",
      "BT",
      false
-    ],
-    [
-     1.879,
-     "56188",
-     "IPERAL CARBURANTI GERA LARIO",
-     "Gera Lario",
-     "CO",
-     false
-    ],
-    [
-     1.899,
-     "42297",
-     "MIGLIORE CARBURANTE",
-     "Sala Consilina",
-     "SA",
-     false
-    ],
-    [
-     1.899,
-     "52131",
-     "eMMeGi",
-     "Sala Consilina",
-     "SA",
-     false
-    ],
-    [
-     1.899,
-     "62910",
-     "IP FM PETROL VALDERA",
-     "Pontedera",
-     "PI",
-     false
     ]
    ],
    "piu_alti": [
     [
-     2.479,
-     "54357",
-     "KEROPETROL SPA MIRANDOLA",
-     "Mirandola",
-     "MO",
-     false
-    ],
-    [
-     2.499,
-     "50393",
-     "Delta Petroli Srl (CZ)",
-     "Catanzaro",
-     "CZ",
-     false
-    ],
-    [
      2.599,
-     "20257",
-     "Q8 Eisenstecken Mebo 20",
-     "Bolzano",
-     "BZ",
+     "47341",
+     "DALOIL 1971",
+     "Vignate",
+     "MI",
      false
     ],
     [
@@ -749,6 +733,22 @@
      "MEBORAST",
      "Appiano Sulla Strada Del Vino",
      "BZ",
+     false
+    ],
+    [
+     3.199,
+     "51933",
+     "OIL ITALIA LONGARONE",
+     "Longarone",
+     "BL",
+     false
+    ],
+    [
+     3.199,
+     "55363",
+     "Azzalini Energie Belluno Metano",
+     "Belluno",
+     "BL",
      false
     ]
    ]
