@@ -1,14 +1,14 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "keys": {
   "B0": {
-   "n": 13541,
+   "n": 13484,
    "min": 1.116,
-   "p5": 1.867,
+   "p5": 1.859,
    "med": 2.079,
-   "p95": 2.2,
+   "p95": 2.199,
    "max": 3.25,
-   "sotto_1.7": 13,
+   "sotto_1.7": 12,
    "sopra_2.4": 63,
    "piu_bassi": [
     [
@@ -96,14 +96,14 @@
    ]
   },
   "B1": {
-   "n": 19974,
+   "n": 19926,
    "min": 1.116,
-   "p5": 1.849,
-   "med": 1.888,
-   "p95": 1.966,
-   "max": 2.899,
-   "sotto_1.7": 19,
-   "sopra_2.4": 16,
+   "p5": 1.848,
+   "med": 1.885,
+   "p95": 1.959,
+   "max": 2.789,
+   "sotto_1.7": 20,
+   "sopra_2.4": 15,
    "piu_bassi": [
     [
      1.116,
@@ -157,6 +157,14 @@
    "piu_alti": [
     [
      2.699,
+     "61729",
+     "POSTUMIA NORD",
+     "Bolzano Vicentino",
+     "VI",
+     true
+    ],
+    [
+     2.699,
      "61730",
      "POSTUMIA SUD",
      "Bolzano Vicentino",
@@ -178,26 +186,18 @@
      "Marsciano",
      "PG",
      false
-    ],
-    [
-     2.899,
-     "55279",
-     "Q8 SANTARCANGELO",
-     "Santarcangelo Di Romagna",
-     "RN",
-     false
     ]
    ]
   },
   "D0": {
-   "n": 13497,
+   "n": 13441,
    "min": 1.284,
-   "p5": 2.147,
-   "med": 2.359,
+   "p5": 2.139,
+   "med": 2.358,
    "p95": 2.479,
    "max": 3.189,
-   "sotto_1.7": 14,
-   "sopra_2.4": 2255,
+   "sotto_1.7": 13,
+   "sopra_2.4": 2051,
    "piu_bassi": [
     [
      1.284,
@@ -205,14 +205,6 @@
      "GES.CAR. SAS",
      "Livigno",
      "SO",
-     false
-    ],
-    [
-     1.599,
-     "54868",
-     "STAR OIL",
-     "Roma",
-     "RM",
      false
     ],
     [
@@ -243,6 +235,14 @@
      1.623,
      "21869",
      "TOTAL ERG - LIVIGNO",
+     "Livigno",
+     "SO",
+     false
+    ],
+    [
+     1.638,
+     "22670",
+     "CU.BA. SRL",
      "Livigno",
      "SO",
      false
@@ -284,14 +284,14 @@
    ]
   },
   "D1": {
-   "n": 19945,
+   "n": 19897,
    "min": 1.111,
    "p5": 2.129,
-   "med": 2.165,
+   "med": 2.164,
    "p95": 2.219,
    "max": 2.899,
    "sotto_1.7": 23,
-   "sopra_2.4": 65,
+   "sopra_2.4": 64,
    "piu_bassi": [
     [
      1.111,
@@ -378,15 +378,23 @@
    ]
   },
   "G0": {
-   "n": 4470,
-   "min": 0.629,
+   "n": 4459,
+   "min": 0.624,
    "p5": 0.779,
-   "med": 0.849,
+   "med": 0.848,
    "p95": 0.949,
    "max": 1.399,
-   "sotto_1.7": 4470,
+   "sotto_1.7": 4459,
    "sopra_2.4": 0,
    "piu_bassi": [
+    [
+     0.624,
+     "39144",
+     "bc thiene",
+     "Thiene",
+     "VI",
+     false
+    ],
     [
      0.629,
      "49456",
@@ -426,14 +434,6 @@
      "Martinsicuro",
      "TE",
      false
-    ],
-    [
-     0.69,
-     "32716",
-     "SERVICE AREA MONTANARELLA SRL",
-     "Melfi",
-     "PZ",
-     false
     ]
    ],
    "piu_alti": [
@@ -472,13 +472,13 @@
    ]
   },
   "G1": {
-   "n": 154,
+   "n": 149,
    "min": 0.677,
    "p5": 0.759,
    "med": 0.839,
    "p95": 0.949,
    "max": 0.999,
-   "sotto_1.7": 154,
+   "sotto_1.7": 149,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -490,7 +490,7 @@
      false
     ],
     [
-     0.725,
+     0.723,
      "63765",
      "RIETI",
      "Rieti",
@@ -566,14 +566,14 @@
    ]
   },
   "M0": {
-   "n": 1451,
+   "n": 1448,
    "min": 0.936,
    "p5": 1.849,
-   "med": 2.197,
+   "med": 2.19,
    "p95": 2.499,
    "max": 4.999,
-   "sotto_1.7": 43,
-   "sopra_2.4": 114,
+   "sotto_1.7": 42,
+   "sopra_2.4": 113,
    "piu_bassi": [
     [
      0.936,
@@ -581,14 +581,6 @@
      "FIRENZE VIA SENESE 207/A",
      "Firenze",
      "FI",
-     false
-    ],
-    [
-     1.0,
-     "59581",
-     "Agrimetano Pottino",
-     "Resuttano",
-     "CL",
      false
     ],
     [
@@ -621,6 +613,14 @@
      "SHELL BERGAMO",
      "Bergamo",
      "BG",
+     false
+    ],
+    [
+     1.49,
+     "63365",
+     "G.D.M. S.N.C. DI MARGHERITA GIUSEPPE, DONATO E MARIO",
+     "Viggiano",
+     "PZ",
      false
     ]
    ],
