@@ -1,1 +1,4 @@
-Titoli salvati: 12
+Ricerca «prezzi carburanti benzina gasolio» non riuscita: HTTP Error 503: Service Unavailable
+Ricerca «accise carburanti» non riuscita: HTTP Error 503: Service Unavailable
+Ricerca «rincari benzina gasolio self» non riuscita: HTTP Error 503: Service Unavailable
+Nessun titolo nuovo (3 ricerche su 3 in errore): lascio il file com'e'.
