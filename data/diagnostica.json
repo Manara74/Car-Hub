@@ -1,12 +1,12 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "keys": {
   "B0": {
-   "n": 13502,
+   "n": 13481,
    "min": 1.116,
    "p5": 1.849,
    "med": 2.059,
-   "p95": 2.198,
+   "p95": 2.189,
    "max": 3.25,
    "sotto_1.7": 13,
    "sopra_2.4": 59,
@@ -78,11 +78,11 @@
      false
     ],
     [
-     2.789,
-     "62304",
-     "DAL ZOTTO S.A.S.",
-     "Pantelleria",
-     "TP",
+     2.985,
+     "62903",
+     "PLM GROUP",
+     "Uggiano La Chiesa",
+     "LE",
      false
     ],
     [
@@ -96,15 +96,23 @@
    ]
   },
   "B1": {
-   "n": 19949,
-   "min": 1.116,
-   "p5": 1.829,
+   "n": 19931,
+   "min": 1.089,
+   "p5": 1.828,
    "med": 1.879,
    "p95": 1.949,
    "max": 2.789,
-   "sotto_1.7": 17,
+   "sotto_1.7": 18,
    "sopra_2.4": 15,
    "piu_bassi": [
+    [
+     1.089,
+     "59378",
+     "IP",
+     "Rieti",
+     "RI",
+     false
+    ],
     [
      1.116,
      "22628",
@@ -144,25 +152,9 @@
      "Livigno",
      "SO",
      false
-    ],
-    [
-     1.508,
-     "23219",
-     "PETROL",
-     "Livigno",
-     "SO",
-     false
     ]
    ],
    "piu_alti": [
-    [
-     2.699,
-     "61729",
-     "POSTUMIA NORD",
-     "Bolzano Vicentino",
-     "VI",
-     true
-    ],
     [
      2.699,
      "61730",
@@ -170,6 +162,14 @@
      "Bolzano Vicentino",
      "VI",
      true
+    ],
+    [
+     2.759,
+     "12654",
+     "Staz. Carburanti De Simone Domenico",
+     "Milano",
+     "MI",
+     false
     ],
     [
      2.763,
@@ -190,14 +190,14 @@
    ]
   },
   "D0": {
-   "n": 13457,
+   "n": 13435,
    "min": 1.268,
-   "p5": 2.119,
-   "med": 2.339,
+   "p5": 2.118,
+   "med": 2.329,
    "p95": 2.459,
    "max": 3.189,
-   "sotto_1.7": 14,
-   "sopra_2.4": 1542,
+   "sotto_1.7": 15,
+   "sopra_2.4": 1392,
    "piu_bassi": [
     [
      1.268,
@@ -284,14 +284,14 @@
    ]
   },
   "D1": {
-   "n": 19920,
+   "n": 19899,
    "min": 1.111,
    "p5": 2.099,
-   "med": 2.159,
+   "med": 2.145,
    "p95": 2.199,
    "max": 2.899,
-   "sotto_1.7": 25,
-   "sopra_2.4": 56,
+   "sotto_1.7": 24,
+   "sopra_2.4": 57,
    "piu_bassi": [
     [
      1.111,
@@ -299,14 +299,6 @@
      "Tiziano",
      "Roma",
      "RM",
-     false
-    ],
-    [
-     1.179,
-     "44732",
-     "Muro Leccese",
-     "Muro Leccese",
-     "LE",
      false
     ],
     [
@@ -337,6 +329,14 @@
      1.598,
      "51363",
      "Global Srl",
+     "Livigno",
+     "SO",
+     false
+    ],
+    [
+     1.607,
+     "23219",
+     "PETROL",
      "Livigno",
      "SO",
      false
@@ -378,13 +378,13 @@
    ]
   },
   "G0": {
-   "n": 4466,
+   "n": 4450,
    "min": 0.629,
    "p5": 0.779,
    "med": 0.839,
    "p95": 0.948,
    "max": 1.399,
-   "sotto_1.7": 4466,
+   "sotto_1.7": 4450,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -401,14 +401,6 @@
      "GRAZI PETROLI",
      "Modena",
      "MO",
-     false
-    ],
-    [
-     0.669,
-     "55084",
-     "GREEN GAS  STAZIONE DI SERVIZIO",
-     "San Cipriano D'Aversa",
-     "CE",
      false
     ],
     [
@@ -434,15 +426,23 @@
      "Mariglianella",
      "NA",
      false
+    ],
+    [
+     0.699,
+     "51220",
+     "USAGAS SRL",
+     "San Giuseppe Vesuviano",
+     "NA",
+     false
     ]
    ],
    "piu_alti": [
     [
-     1.099,
-     "51112",
-     "SCIAGOIL",
-     "Gela",
-     "CL",
+     1.111,
+     "51787",
+     "marco pensè",
+     "Sassari",
+     "SS",
      false
     ],
     [
@@ -472,13 +472,13 @@
    ]
   },
   "G1": {
-   "n": 152,
+   "n": 153,
    "min": 0.677,
-   "p5": 0.759,
+   "p5": 0.769,
    "med": 0.839,
    "p95": 0.949,
    "max": 0.999,
-   "sotto_1.7": 152,
+   "sotto_1.7": 153,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -495,14 +495,6 @@
      "RIETI",
      "Rieti",
      "RI",
-     false
-    ],
-    [
-     0.729,
-     "61785",
-     "Economy srl - Caltignaga",
-     "Caltignaga",
-     "NO",
      false
     ],
     [
@@ -527,6 +519,14 @@
      "ENI via emilia levante faenza",
      "Faenza",
      "RA",
+     false
+    ],
+    [
+     0.759,
+     "62987",
+     "PETROLITALIA AVEZZANO",
+     "Avezzano",
+     "AQ",
      false
     ]
    ],
@@ -566,14 +566,14 @@
    ]
   },
   "M0": {
-   "n": 1441,
+   "n": 1437,
    "min": 0.936,
    "p5": 1.869,
-   "med": 2.189,
+   "med": 2.187,
    "p95": 2.499,
    "max": 4.999,
-   "sotto_1.7": 39,
-   "sopra_2.4": 109,
+   "sotto_1.7": 38,
+   "sopra_2.4": 99,
    "piu_bassi": [
     [
      0.936,
@@ -660,14 +660,14 @@
    ]
   },
   "M1": {
-   "n": 103,
+   "n": 102,
    "min": 1.315,
    "p5": 1.829,
    "med": 2.099,
    "p95": 2.599,
    "max": 3.199,
    "sotto_1.7": 4,
-   "sopra_2.4": 9,
+   "sopra_2.4": 8,
    "piu_bassi": [
     [
      1.315,
