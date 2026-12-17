@@ -1,15 +1,15 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "keys": {
   "B0": {
-   "n": 13481,
+   "n": 13547,
    "min": 1.116,
-   "p5": 1.849,
-   "med": 2.059,
+   "p5": 1.84,
+   "med": 2.058,
    "p95": 2.189,
    "max": 3.25,
    "sotto_1.7": 13,
-   "sopra_2.4": 59,
+   "sopra_2.4": 60,
    "piu_bassi": [
     [
      1.116,
@@ -52,9 +52,9 @@
      false
     ],
     [
-     1.509,
-     "51364",
-     "Q8 PETROL STATION & DUTY FREE",
+     1.508,
+     "51363",
+     "Global Srl",
      "Livigno",
      "SO",
      false
@@ -96,11 +96,11 @@
    ]
   },
   "B1": {
-   "n": 19931,
+   "n": 20011,
    "min": 1.089,
-   "p5": 1.828,
+   "p5": 1.819,
    "med": 1.879,
-   "p95": 1.949,
+   "p95": 1.944,
    "max": 2.789,
    "sotto_1.7": 18,
    "sopra_2.4": 15,
@@ -130,6 +130,14 @@
      false
     ],
     [
+     1.493,
+     "51363",
+     "Global Srl",
+     "Livigno",
+     "SO",
+     false
+    ],
+    [
      1.503,
      "21866",
      "TOTAL ERG - LIVIGNO",
@@ -144,17 +152,17 @@
      "Livigno",
      "SO",
      false
-    ],
-    [
-     1.503,
-     "51363",
-     "Global Srl",
-     "Livigno",
-     "SO",
-     false
     ]
    ],
    "piu_alti": [
+    [
+     2.699,
+     "61729",
+     "POSTUMIA NORD",
+     "Bolzano Vicentino",
+     "VI",
+     true
+    ],
     [
      2.699,
      "61730",
@@ -162,14 +170,6 @@
      "Bolzano Vicentino",
      "VI",
      true
-    ],
-    [
-     2.759,
-     "12654",
-     "Staz. Carburanti De Simone Domenico",
-     "Milano",
-     "MI",
-     false
     ],
     [
      2.763,
@@ -190,14 +190,14 @@
    ]
   },
   "D0": {
-   "n": 13435,
+   "n": 13502,
    "min": 1.268,
-   "p5": 2.118,
+   "p5": 2.099,
    "med": 2.329,
-   "p95": 2.459,
+   "p95": 2.449,
    "max": 3.189,
    "sotto_1.7": 15,
-   "sopra_2.4": 1392,
+   "sopra_2.4": 1282,
    "piu_bassi": [
     [
      1.268,
@@ -213,6 +213,14 @@
      "STAR OIL",
      "Roma",
      "RM",
+     false
+    ],
+    [
+     1.603,
+     "51363",
+     "Global Srl",
+     "Livigno",
+     "SO",
      false
     ],
     [
@@ -235,14 +243,6 @@
      1.608,
      "21869",
      "TOTAL ERG - LIVIGNO",
-     "Livigno",
-     "SO",
-     false
-    ],
-    [
-     1.612,
-     "51364",
-     "Q8 PETROL STATION & DUTY FREE",
      "Livigno",
      "SO",
      false
@@ -284,14 +284,14 @@
    ]
   },
   "D1": {
-   "n": 19899,
+   "n": 19982,
    "min": 1.111,
-   "p5": 2.099,
-   "med": 2.145,
+   "p5": 2.089,
+   "med": 2.14,
    "p95": 2.199,
    "max": 2.899,
    "sotto_1.7": 24,
-   "sopra_2.4": 57,
+   "sopra_2.4": 56,
    "piu_bassi": [
     [
      1.111,
@@ -326,7 +326,7 @@
      false
     ],
     [
-     1.598,
+     1.588,
      "51363",
      "Global Srl",
      "Livigno",
@@ -378,13 +378,13 @@
    ]
   },
   "G0": {
-   "n": 4450,
+   "n": 4475,
    "min": 0.629,
    "p5": 0.779,
    "med": 0.839,
    "p95": 0.948,
    "max": 1.399,
-   "sotto_1.7": 4450,
+   "sotto_1.7": 4475,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -472,13 +472,13 @@
    ]
   },
   "G1": {
-   "n": 153,
+   "n": 155,
    "min": 0.677,
    "p5": 0.769,
    "med": 0.839,
    "p95": 0.949,
    "max": 0.999,
-   "sotto_1.7": 153,
+   "sotto_1.7": 155,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -566,14 +566,14 @@
    ]
   },
   "M0": {
-   "n": 1437,
+   "n": 1442,
    "min": 0.936,
-   "p5": 1.869,
-   "med": 2.187,
+   "p5": 1.86,
+   "med": 2.179,
    "p95": 2.499,
    "max": 4.999,
-   "sotto_1.7": 38,
-   "sopra_2.4": 99,
+   "sotto_1.7": 40,
+   "sopra_2.4": 96,
    "piu_bassi": [
     [
      0.936,
@@ -592,6 +592,14 @@
      false
     ],
     [
+     1.034,
+     "63351",
+     "11418 ASTI",
+     "Asti",
+     "AT",
+     false
+    ],
+    [
      1.24,
      "16477",
      "STAR OIL",
@@ -600,27 +608,19 @@
      false
     ],
     [
+     1.359,
+     "40678",
+     "Stazione di servizio F.ll.i Buono",
+     "Terzigno",
+     "NA",
+     false
+    ],
+    [
      1.395,
      "29850",
      "Sia Fuel San Martino di Venezze",
      "San Martino Di Venezze",
      "RO",
-     false
-    ],
-    [
-     1.399,
-     "59551",
-     "SHELL BERGAMO",
-     "Bergamo",
-     "BG",
-     false
-    ],
-    [
-     1.49,
-     "63365",
-     "G.D.M. S.N.C. DI MARGHERITA GIUSEPPE, DONATO E MARIO",
-     "Viggiano",
-     "PZ",
      false
     ]
    ],
@@ -660,7 +660,7 @@
    ]
   },
   "M1": {
-   "n": 102,
+   "n": 103,
    "min": 1.315,
    "p5": 1.829,
    "med": 2.099,
