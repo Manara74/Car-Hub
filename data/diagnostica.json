@@ -1,12 +1,12 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "keys": {
   "B0": {
-   "n": 13513,
+   "n": 13516,
    "min": 1.108,
-   "p5": 1.833,
+   "p5": 1.829,
    "med": 2.049,
-   "p95": 2.184,
+   "p95": 2.179,
    "max": 3.25,
    "sotto_1.7": 13,
    "sopra_2.4": 55,
@@ -52,9 +52,9 @@
      false
     ],
     [
-     1.496,
-     "22687",
-     "Tre.Car. S.r.l.",
+     1.494,
+     "23219",
+     "PETROL",
      "Livigno",
      "SO",
      false
@@ -78,11 +78,11 @@
      false
     ],
     [
-     2.995,
-     "7873",
-     "Self Area Agip n°4581 Gest. Abbati & Fagiolo snc",
-     "Bastia Umbra",
-     "PG",
+     2.955,
+     "46889",
+     "ENI Piazzolla Fausta",
+     "Bergamo",
+     "BG",
      false
     ],
     [
@@ -96,11 +96,11 @@
    ]
   },
   "B1": {
-   "n": 19969,
+   "n": 19979,
    "min": 1.089,
    "p5": 1.809,
    "med": 1.869,
-   "p95": 1.935,
+   "p95": 1.934,
    "max": 2.789,
    "sotto_1.7": 18,
    "sopra_2.4": 15,
@@ -190,19 +190,27 @@
    ]
   },
   "D0": {
-   "n": 13468,
+   "n": 13473,
    "min": 1.251,
    "p5": 2.089,
    "med": 2.309,
    "p95": 2.439,
    "max": 3.169,
    "sotto_1.7": 14,
-   "sopra_2.4": 1049,
+   "sopra_2.4": 1039,
    "piu_bassi": [
     [
      1.251,
      "22628",
      "GES.CAR. SAS",
+     "Livigno",
+     "SO",
+     false
+    ],
+    [
+     1.595,
+     "51364",
+     "Q8 PETROL STATION & DUTY FREE",
      "Livigno",
      "SO",
      false
@@ -224,27 +232,19 @@
      false
     ],
     [
+     1.597,
+     "23219",
+     "PETROL",
+     "Livigno",
+     "SO",
+     false
+    ],
+    [
      1.598,
      "21866",
      "TOTAL ERG - LIVIGNO",
      "Livigno",
      "SO",
-     false
-    ],
-    [
-     1.598,
-     "21869",
-     "TOTAL ERG - LIVIGNO",
-     "Livigno",
-     "SO",
-     false
-    ],
-    [
-     1.599,
-     "54868",
-     "STAR OIL",
-     "Roma",
-     "RM",
      false
     ]
    ],
@@ -284,14 +284,14 @@
    ]
   },
   "D1": {
-   "n": 19940,
+   "n": 19954,
    "min": 1.198,
    "p5": 2.069,
-   "med": 2.13,
-   "p95": 2.19,
+   "med": 2.129,
+   "p95": 2.189,
    "max": 2.899,
    "sotto_1.7": 22,
-   "sopra_2.4": 47,
+   "sopra_2.4": 46,
    "piu_bassi": [
     [
      1.198,
@@ -326,17 +326,17 @@
      false
     ],
     [
-     1.596,
-     "22670",
-     "CU.BA. SRL",
+     1.595,
+     "51364",
+     "Q8 PETROL STATION & DUTY FREE",
      "Livigno",
      "SO",
      false
     ],
     [
-     1.597,
-     "22687",
-     "Tre.Car. S.r.l.",
+     1.596,
+     "22670",
+     "CU.BA. SRL",
      "Livigno",
      "SO",
      false
@@ -378,13 +378,13 @@
    ]
   },
   "G0": {
-   "n": 4455,
+   "n": 4457,
    "min": 0.629,
    "p5": 0.779,
    "med": 0.839,
-   "p95": 0.948,
+   "p95": 0.945,
    "max": 1.399,
-   "sotto_1.7": 4455,
+   "sotto_1.7": 4457,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -401,6 +401,14 @@
      "GRAZI PETROLI",
      "Modena",
      "MO",
+     false
+    ],
+    [
+     0.669,
+     "59551",
+     "SHELL BERGAMO",
+     "Bergamo",
+     "BG",
      false
     ],
     [
@@ -424,14 +432,6 @@
      "64084",
      "BNC POWER",
      "Mariglianella",
-     "NA",
-     false
-    ],
-    [
-     0.699,
-     "51220",
-     "USAGAS SRL",
-     "San Giuseppe Vesuviano",
      "NA",
      false
     ]
@@ -566,10 +566,10 @@
    ]
   },
   "M0": {
-   "n": 1443,
+   "n": 1448,
    "min": 0.936,
    "p5": 1.849,
-   "med": 2.169,
+   "med": 2.163,
    "p95": 2.498,
    "max": 4.999,
    "sotto_1.7": 41,
@@ -581,14 +581,6 @@
      "FIRENZE VIA SENESE 207/A",
      "Firenze",
      "FI",
-     false
-    ],
-    [
-     0.991,
-     "34384",
-     "ENI",
-     "Piedimulera",
-     "VB",
      false
     ],
     [
@@ -621,6 +613,14 @@
      "Stazione di servizio F.ll.i Buono",
      "Terzigno",
      "NA",
+     false
+    ],
+    [
+     1.395,
+     "29850",
+     "Sia Fuel San Martino di Venezze",
+     "San Martino Di Venezze",
+     "RO",
      false
     ]
    ],
@@ -660,7 +660,7 @@
    ]
   },
   "M1": {
-   "n": 102,
+   "n": 104,
    "min": 1.315,
    "p5": 1.829,
    "med": 2.099,
