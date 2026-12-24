@@ -1,15 +1,15 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "keys": {
   "B0": {
-   "n": 13464,
+   "n": 13458,
    "min": 1.108,
    "p5": 1.829,
-   "med": 2.047,
+   "med": 2.046,
    "p95": 2.179,
    "max": 3.25,
    "sotto_1.7": 12,
-   "sopra_2.4": 54,
+   "sopra_2.4": 53,
    "piu_bassi": [
     [
      1.108,
@@ -96,14 +96,14 @@
    ]
   },
   "B1": {
-   "n": 19916,
+   "n": 19919,
    "min": 1.108,
-   "p5": 1.808,
+   "p5": 1.807,
    "med": 1.869,
    "p95": 1.929,
    "max": 2.789,
    "sotto_1.7": 17,
-   "sopra_2.4": 15,
+   "sopra_2.4": 14,
    "piu_bassi": [
     [
      1.108,
@@ -190,14 +190,14 @@
    ]
   },
   "D0": {
-   "n": 13424,
+   "n": 13417,
    "min": 1.251,
    "p5": 2.089,
-   "med": 2.303,
-   "p95": 2.43,
+   "med": 2.299,
+   "p95": 2.429,
    "max": 3.169,
    "sotto_1.7": 12,
-   "sopra_2.4": 991,
+   "sopra_2.4": 971,
    "piu_bassi": [
     [
      1.251,
@@ -284,7 +284,7 @@
    ]
   },
   "D1": {
-   "n": 19892,
+   "n": 19898,
    "min": 1.198,
    "p5": 2.069,
    "med": 2.129,
@@ -344,11 +344,11 @@
    ],
    "piu_alti": [
     [
-     2.719,
-     "40673",
-     "Costanzo Carburanti s.r.l.",
-     "Lampedusa E Linosa",
-     "AG",
+     2.699,
+     "61542",
+     "GR Green Carburanti",
+     "Pantelleria",
+     "TP",
      false
     ],
     [
@@ -378,15 +378,23 @@
    ]
   },
   "G0": {
-   "n": 4434,
-   "min": 0.629,
+   "n": 4439,
+   "min": 0.619,
    "p5": 0.779,
    "med": 0.839,
-   "p95": 0.943,
+   "p95": 0.945,
    "max": 1.399,
-   "sotto_1.7": 4434,
+   "sotto_1.7": 4439,
    "sopra_2.4": 0,
    "piu_bassi": [
+    [
+     0.619,
+     "64305",
+     "Preganziol via Terraglio",
+     "Preganziol",
+     "TV",
+     false
+    ],
     [
      0.629,
      "49456",
@@ -426,31 +434,23 @@
      "Mariglianella",
      "NA",
      false
-    ],
-    [
-     0.684,
-     "64084",
-     "BNC POWER",
-     "Mariglianella",
-     "NA",
-     false
     ]
    ],
    "piu_alti": [
-    [
-     1.099,
-     "33354",
-     "D'AGATI GRAZIA",
-     "Castel Di Iudica",
-     "CT",
-     false
-    ],
     [
      1.099,
      "51112",
      "SCIAGOIL",
      "Gela",
      "CL",
+     false
+    ],
+    [
+     1.111,
+     "51787",
+     "marco pensè",
+     "Sassari",
+     "SS",
      false
     ],
     [
@@ -472,13 +472,13 @@
    ]
   },
   "G1": {
-   "n": 151,
+   "n": 153,
    "min": 0.677,
    "p5": 0.769,
    "med": 0.839,
    "p95": 0.949,
    "max": 0.999,
-   "sotto_1.7": 151,
+   "sotto_1.7": 153,
    "sopra_2.4": 0,
    "piu_bassi": [
     [
@@ -498,19 +498,19 @@
      false
     ],
     [
-     0.739,
-     "62987",
-     "PETROLITALIA AVEZZANO",
-     "Avezzano",
-     "AQ",
-     false
-    ],
-    [
      0.744,
      "63765",
      "RIETI",
      "Rieti",
      "RI",
+     false
+    ],
+    [
+     0.749,
+     "62987",
+     "PETROLITALIA AVEZZANO",
+     "Avezzano",
+     "AQ",
      false
     ],
     [
@@ -566,13 +566,13 @@
    ]
   },
   "M0": {
-   "n": 1441,
+   "n": 1443,
    "min": 0.936,
-   "p5": 1.849,
-   "med": 2.16,
+   "p5": 1.877,
+   "med": 2.149,
    "p95": 2.497,
    "max": 4.999,
-   "sotto_1.7": 40,
+   "sotto_1.7": 38,
    "sopra_2.4": 79,
    "piu_bassi": [
     [
@@ -608,37 +608,37 @@
      false
     ],
     [
-     1.359,
-     "40678",
-     "Stazione di servizio F.ll.i Buono",
-     "Terzigno",
-     "NA",
-     false
-    ],
-    [
      1.395,
      "29850",
      "Sia Fuel San Martino di Venezze",
      "San Martino Di Venezze",
      "RO",
      false
+    ],
+    [
+     1.399,
+     "59551",
+     "SHELL BERGAMO",
+     "Bergamo",
+     "BG",
+     false
     ]
    ],
    "piu_alti": [
     [
-     3.199,
-     "51933",
-     "OIL ITALIA LONGARONE",
-     "Longarone",
-     "BL",
+     2.999,
+     "4772",
+     "Erredue snc",
+     "Guardamiglio",
+     "LO",
      false
     ],
     [
-     3.199,
-     "55363",
-     "Azzalini Energie Belluno Metano",
-     "Belluno",
-     "BL",
+     2.999,
+     "53156",
+     "DB Carburanti Cefalù",
+     "Cefalù",
+     "PA",
      false
     ],
     [
@@ -664,10 +664,10 @@
    "min": 1.315,
    "p5": 1.829,
    "med": 2.089,
-   "p95": 2.5,
-   "max": 3.199,
+   "p95": 2.599,
+   "max": 2.899,
    "sotto_1.7": 4,
-   "sopra_2.4": 7,
+   "sopra_2.4": 8,
    "piu_bassi": [
     [
      1.315,
@@ -736,7 +736,7 @@
      false
     ],
     [
-     3.199,
+     2.899,
      "51933",
      "OIL ITALIA LONGARONE",
      "Longarone",
@@ -744,7 +744,7 @@
      false
     ],
     [
-     3.199,
+     2.899,
      "55363",
      "Azzalini Energie Belluno Metano",
      "Belluno",
